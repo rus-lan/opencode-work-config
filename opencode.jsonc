@@ -143,10 +143,6 @@
           "PLAYWRIGHT_HOST_PLATFORM_OVERRIDE": "ubuntu24.04-x64"
         }
       },
-      "holst": {
-        "type": "remote",
-        "url": "http://127.0.0.1:47641/mcp"
-      },
       "cedrus": {
         "type": "local",
         "command": [
