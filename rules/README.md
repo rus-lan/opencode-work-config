@@ -3,7 +3,7 @@
 Правила для сабагентов-разработчиков (react-dev, go-dev, rust-dev).
 Загружаются через `skill("rule-name")` или по совпадению с задачей.
 
-## Индекс (13 правил)
+## Индекс (14 правил)
 
 | Правило | Для кого | Описание |
 |---------|----------|----------|
@@ -20,6 +20,7 @@
 | git-commit-push | orchestrator | Глобальный запрет на git commit/push без явного разрешения пользователя |
 | confluence-links | mcp-confluence | Поиск и формирование ссылок в Confluence при работе через MCP |
 | confluence-calendar | mcp-confluence / orchestrator | Календарь Confluence Team Calendars — REST events.json, формат дат, headful-перехват |
+| mcp-gitlab-no-search | orchestrator / все агенты | GitLab — запрет MCP-поиска по файлам/коду; клонировать репо в `source/` и искать локально |
 
 ## Замечание о размере правил
 
